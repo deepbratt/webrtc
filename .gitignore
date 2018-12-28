@@ -16,3 +16,5 @@ vendor/
 *.ivf
 tags
 cover.out
+config.bat
+node_modules
